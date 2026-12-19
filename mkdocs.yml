@@ -1,0 +1,69 @@
+site_name: Biology · 苏格拉底启发式深度伴学书
+site_description: 苏格拉底启发式生物学深度伴学电子书：置顶生成 Prompt 与 MIT 7.016 课堂伴学讲义
+site_author: Peter
+
+theme:
+  name: material
+  language: zh
+  font: false
+  palette:
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      primary: custom
+      accent: custom
+      toggle:
+        icon: material/brightness-7
+        name: 切换至深色护眼模式
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      primary: custom
+      accent: custom
+      toggle:
+        icon: material/brightness-4
+        name: 切换至浅色纸本模式
+  features:
+    - navigation.tabs
+    - navigation.sections
+    - navigation.top
+    - navigation.footer
+    - content.code.copy
+    - search.highlight
+    - search.suggest
+
+plugins:
+  - search
+
+markdown_extensions:
+  - admonition
+  - attr_list
+  - def_list
+  - footnotes
+  - md_in_html
+  - tables
+  - pymdownx.arithmatex:
+      generic: true
+  - pymdownx.details
+  - pymdownx.superfences:
+      custom_fences:
+        - name: mermaid
+          class: mermaid
+          format: !!python/name:pymdownx.superfences.fence_code_format
+  - toc:
+      permalink: true
+      slugify: !!python/object/apply:pymdownx.slugs.slugify {kwds: {case: lower}}
+
+extra_css:
+  - assets/stylesheets/textbook.css
+
+extra_javascript:
+  - https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js
+  - https://unpkg.com/mermaid@10/dist/mermaid.min.js
+
+nav:
+  - 开篇与置顶 Prompt:
+      - 伴学讲义总 Prompt 与全书目录: index.md
+  - MIT 7.016 伴学讲义:
+      - 第一篇 导论与生命化学地基:
+          - 第 1 讲 从“原始浓汤”到会折纸的胚胎: part1-biochemistry/lec01-primordial-soup-to-origami-embryos.md
+          - 第 2 讲 从原子“乐高”到细胞边界: part1-biochemistry/lec02-atoms-to-cell-borders.md
+          - 第 3 讲 从“半生不熟的意大利面”到人体钢筋: part1-biochemistry/lec03-spaghetti-to-human-rebar.md
