@@ -98,4 +98,8 @@ DNA 复性与同位素侦探工具箱、Hershey-Chase 与 Meselson-Stahl 经典�
 ### [第 8 讲：十亿分之一容错率、端粒酶与转录启程](part2-molecular-biology/lec08-dna-repair-telomerase-and-transcription.md)
 聚合酶即时校对与 BER/NER 双重 DNA 修复手术、线性染色体末端缺口与端粒酶衰老时钟、RNA 聚合酶与 $\alpha$-鹅膏蕈碱毒素、TATA 盒启动子“飞机跑道”与模板链判定。
 </div>
+<div class="quick-entry-card" markdown>
+### [第 9 讲：染色质开关、mRNA“防弹衣”与 RNA 剪接](part2-molecular-biology/lec09-transcription-control-and-rna-processing.md)
+转录调控与组蛋白乙酰化/DNA 甲基化化学拔河、$5'$ 倒装帽与 $3'$ Poly(A)“煮蛋计时器”及 `oligo-dT` 钓转录组、剪接体两步酯交换套索与可变剪接、79 外显子杜氏肌营养不良症。
+</div>
 </div>
