@@ -71,4 +71,8 @@
 ### [第 3 讲：从“半生不熟的意大利面”到人体钢筋](part1-biochemistry/lec03-spaghetti-to-human-rebar.md)
 “跳芭蕾”磷脂与自愈半透膜、20 种氨基酸性格速判、肽键平面旋转受限、蛋白质一至四级折叠与 GB1 超算“熔球坍缩”、胶原蛋白三螺旋 `Gly -> Ala` 脆骨病破案。
 </div>
+<div class="quick-entry-card" markdown>
+### [第 4 讲：从分子病破案到酶的催化魔法](part1-biochemistry/lec04-sickle-cell-to-enzyme-magic.md)
+“炒鸡蛋铁律”与蛋白质变性、血红蛋白 $\alpha_2\beta_2$ 协同携氧与 `Glu(6) -> Val(6)` 镰刀型细胞贫血追尾现场、杂合子抗疟优势、$\Delta G$ 与活化能 $E_{\text{act}}$、催化剂三条铁律与酶抑制剂。
+</div>
 </div>
