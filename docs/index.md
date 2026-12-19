@@ -94,4 +94,8 @@ PKU 外围突变与阿斯巴甜警报、反应偶联与负反馈刹车、`-OSE` 
 ### [第 7 讲：20 分钟无损拷贝 500 万个碱基对](part2-molecular-biology/lec07-dna-replication-choreography.md)
 DNA 复性与同位素侦探工具箱、Hershey-Chase 与 Meselson-Stahl 经典破案、32 亿碱基对的多起点复制与组蛋白解压、前导链/滞后链冈崎片段与拓扑异构酶神药。
 </div>
+<div class="quick-entry-card" markdown>
+### [第 8 讲：十亿分之一容错率、端粒酶与转录启程](part2-molecular-biology/lec08-dna-repair-telomerase-and-transcription.md)
+聚合酶即时校对与 BER/NER 双重 DNA 修复手术、线性染色体末端缺口与端粒酶衰老时钟、RNA 聚合酶与 $\alpha$-鹅膏蕈碱毒素、TATA 盒启动子“飞机跑道”与模板链判定。
+</div>
 </div>
