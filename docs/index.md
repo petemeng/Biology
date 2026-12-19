@@ -58,6 +58,8 @@
 
 ## 📚 课程伴学章节目录（MIT 7.016 Introductory Biology）
 
+### 第一篇：导论与生命化学地基（Unit 1–2）
+
 <div class="quick-entry-grid" markdown>
 <div class="quick-entry-card" markdown>
 ### [第 1 讲：从一锅“原始浓汤”到会折纸的胚胎](part1-biochemistry/lec01-primordial-soup-to-origami-embryos.md)
@@ -82,5 +84,14 @@ PKU 外围突变与阿斯巴甜警报、反应偶联与负反馈刹车、`-OSE` 
 <div class="quick-entry-card" markdown>
 ### [第 6 讲：从 1:1 神秘密码到用 DNA 折出纳米笑脸](part1-biochemistry/lec06-nucleic-acids-to-dna-origami.md)
 五碳糖“撇号”编号与核酸酸性来源、嘌呤/嘧啶反差速记、查伽夫定律与鲍林“三股螺旋”乌龙、反向平行双螺旋与碱基堆积力、DNA vs. RNA 一氧之差与 DNA 折纸术。
+</div>
+</div>
+
+### 第二篇：细胞分子生物学（Unit 3）
+
+<div class="quick-entry-grid" markdown>
+<div class="quick-entry-card" markdown>
+### [第 7 讲：20 分钟无损拷贝 500 万个碱基对](part2-molecular-biology/lec07-dna-replication-choreography.md)
+DNA 复性与同位素侦探工具箱、Hershey-Chase 与 Meselson-Stahl 经典破案、32 亿碱基对的多起点复制与组蛋白解压、前导链/滞后链冈崎片段与拓扑异构酶神药。
 </div>
 </div>
