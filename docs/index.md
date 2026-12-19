@@ -115,4 +115,8 @@ DNA 复性与同位素侦探工具箱、Hershey-Chase 与 Meselson-Stahl 经典�
 ### [第 11 讲：细胞区室化、内共生与动态细胞骨架](part3-cell-and-genetics/lec11-cells-compartments-and-cytoskeleton.md)
 单细胞 RNA-seq 细胞身份证、非平衡态离子梯度与膜电位、毛线帽胞吞/胞吐拓扑秀、线粒体内共生与“三亲婴儿”、动态微管解聚拉力引擎与双极纺锤体。
 </div>
+<div class="quick-entry-card" markdown>
+### [第 12 讲：染色体分家、减数分裂与不分离事故](part3-cell-and-genetics/lec12-genetics-mitosis-meiosis-and-nondisjunction.md)
+杏仁驯化与法医基因破案、单倍体/二倍体与同源染色体等位基因、有丝分裂克隆 vs. 减数分裂两步减半、24 根泳池泡沫棒真人秀、染色体不分离与癌症/唐氏综合征。
+</div>
 </div>
