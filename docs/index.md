@@ -79,4 +79,8 @@
 ### [第 5 讲：从代谢流水线到糖类的百变江湖](part1-biochemistry/lec05-metabolic-pathways-to-carbohydrates.md)
 PKU 外围突变与阿斯巴甜警报、反应偶联与负反馈刹车、`-OSE` 与 `-ASE` 速辨、五碳/六碳糖链环变身与 $\alpha/\beta$ 糖苷键、ABO 血型糖天线与肠道细菌“万能 O 型血”糖苷酶。
 </div>
+<div class="quick-entry-card" markdown>
+### [第 6 讲：从 1:1 神秘密码到用 DNA 折出纳米笑脸](part1-biochemistry/lec06-nucleic-acids-to-dna-origami.md)
+五碳糖“撇号”编号与核酸酸性来源、嘌呤/嘧啶反差速记、查伽夫定律与鲍林“三股螺旋”乌龙、反向平行双螺旋与碱基堆积力、DNA vs. RNA 一氧之差与 DNA 折纸术。
+</div>
 </div>
