@@ -102,4 +102,8 @@ DNA 复性与同位素侦探工具箱、Hershey-Chase 与 Meselson-Stahl 经典�
 ### [第 9 讲：染色质开关、mRNA“防弹衣”与 RNA 剪接](part2-molecular-biology/lec09-transcription-control-and-rna-processing.md)
 转录调控与组蛋白乙酰化/DNA 甲基化化学拔河、$5'$ 倒装帽与 $3'$ Poly(A)“煮蛋计时器”及 `oligo-dT` 钓转录组、剪接体两步酯交换套索与可变剪接、79 外显子杜氏肌营养不良症。
 </div>
+<div class="quick-entry-card" markdown>
+### [第 10 讲：遗传密码、核糖体翻译与点突变](part2-molecular-biology/lec10-translation-and-mutations.md)
+30 nm 核糖体核酶、三联体密码子与简并性、tRNA 站位与氨酰-tRNA 合成酶精准装弹、ATP/GTP 能量分工、无义/移码/沉默/错义点突变与扩展遗传密码。
+</div>
 </div>
