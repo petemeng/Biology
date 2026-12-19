@@ -75,4 +75,8 @@
 ### [第 4 讲：从分子病破案到酶的催化魔法](part1-biochemistry/lec04-sickle-cell-to-enzyme-magic.md)
 “炒鸡蛋铁律”与蛋白质变性、血红蛋白 $\alpha_2\beta_2$ 协同携氧与 `Glu(6) -> Val(6)` 镰刀型细胞贫血追尾现场、杂合子抗疟优势、$\Delta G$ 与活化能 $E_{\text{act}}$、催化剂三条铁律与酶抑制剂。
 </div>
+<div class="quick-entry-card" markdown>
+### [第 5 讲：从代谢流水线到糖类的百变江湖](part1-biochemistry/lec05-metabolic-pathways-to-carbohydrates.md)
+PKU 外围突变与阿斯巴甜警报、反应偶联与负反馈刹车、`-OSE` 与 `-ASE` 速辨、五碳/六碳糖链环变身与 $\alpha/\beta$ 糖苷键、ABO 血型糖天线与肠道细菌“万能 O 型血”糖苷酶。
+</div>
 </div>
