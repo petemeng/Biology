@@ -107,3 +107,12 @@ DNA 复性与同位素侦探工具箱、Hershey-Chase 与 Meselson-Stahl 经典�
 30 nm 核糖体核酶、三联体密码子与简并性、tRNA 站位与氨酰-tRNA 合成酶精准装弹、ATP/GTP 能量分工、无义/移码/沉默/错义点突变与扩展遗传密码。
 </div>
 </div>
+
+### 第三篇：细胞结构与遗传学（Unit 4）
+
+<div class="quick-entry-grid" markdown>
+<div class="quick-entry-card" markdown>
+### [第 11 讲：细胞区室化、内共生与动态细胞骨架](part3-cell-and-genetics/lec11-cells-compartments-and-cytoskeleton.md)
+单细胞 RNA-seq 细胞身份证、非平衡态离子梯度与膜电位、毛线帽胞吞/胞吐拓扑秀、线粒体内共生与“三亲婴儿”、动态微管解聚拉力引擎与双极纺锤体。
+</div>
+</div>
